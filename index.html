@@ -1,161 +1,103 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <!-- Basic -->
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <!-- Mobile Metas -->
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <!-- Site Metas -->
-    <meta name="keywords" content="" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
+    <meta name="keywords" content="Academic Profile, Mathematics, Computer Engineering, UFV" />
+    <meta name="description" content="First-year academic profile in Mathematics and Computer Engineering at Universidad Francisco de Vitoria." />
+    <meta name="author" content="Your Name" />
 
-    <title>Fundamentals of Computer Engineering</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .container {
-            max-width: 1000px;
-            width: 100%;
-            margin: 0 auto;
-        }
-
-        header {
-            background-color: #333;
-            color: white;
-            padding: 20px 0;
-            text-align: center;
-        }
-
-        .header-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .header-title {
-            font-size: 1.5rem;
-            padding-left: 20px;
-        }
-
-        nav {
-            display: flex;
-            gap: 20px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 1rem;
-            padding: 5px 10px;
-            border-radius: 5px;
-            transition: background-color 0.3s;
-        }
-
-        nav a:hover {
-            background-color: #555;
-        }
-
-        nav a.active {
-            background-color: red;
-            color: white;
-        }
-
-        .footer-section {
-            max-width: 1000px;
-            width: 100%;
-            background-color: #333;
-            color: white;
-            text-align: center;
-        }
-
-        .footer-section a {
-            color: red;
-            text-decoration: none;
-        }
-
-        .footer-section a:hover {
-            text-decoration: underline;
-        }
-
-        .content {
-            height: 800px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            background-color: #f5f5f5;
-        }
-
-        .menu {
-            background-color: #1a1a2e;
-            color: white;
-            padding: 20px 0;
-            text-align: center;
-        }
-
-        .menu-content {
-            display: flex;
-            justify-content: center;
-            gap: 50px;
-            align-items: center;
-        }
-
-        .menu-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .menu-item p {
-            margin: 10px 0 0;
-            font-size: 14px;
-        }
-
-        .menu-icon {
-            width: 40px;
-            height: 40px;
-        }
-    </style>
+    <title>Academic Profile | Fundamentals of Computer Engineering</title>
+    <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
     <header class="container">
         <div class="header-content">
-            <div class="header-title">Webpage Header</div>
+            <div class="header-title">Academic Profile</div>
             <nav>
-                <a href="#" class="active">Home</a>
-                <a href="#">About</a>
-                <a href="#">Contact</a>
+                <a href="index.html" class="active">Profile</a>
+                <a href="contact.html">Contact</a>
             </nav>
         </div>
     </header>
 
     <main class="container">
         <div class="content">
-            <h1>Welcome to the Webpage</h1>
-            <p>This is the central area of the webpage where you can include your content.</p>
+            <section class="hero-card">
+                <img src="images/profile.jpeg" alt="AI-generated portrait of Your Name" class="profile-photo" />
+                <div class="hero-text">
+                    <span class="eyebrow">First-Year Student</span>
+                    <h1>Fernando Gutiérrez Díaz</h1>
+                    <p>
+                        Undergraduate student pursuing the Double Degree in Mathematics and Computer Engineering
+                        at Universidad Francisco de Vitoria (UFV), building a solid foundation in mathematical
+                        reasoning, software development, and core computer engineering systems.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="section-title">Academic Overview</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-label">University</div>
+                        <div class="info-value">Universidad Francisco de Vitoria</div>
+                        <div class="info-sub">Madrid, Spain</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">Degree Program</div>
+                        <div class="info-value">Double Degree in Mathematics &amp; Computer Engineering</div>
+                        <div class="info-sub">Joint quantitative and engineering curriculum</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">Academic Year</div>
+                        <div class="info-value">1st Year</div>
+                        <div class="info-sub">Foundational undergraduate stage</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-label">Featured Course</div>
+                        <div class="info-value">Fundamentals of Computer Engineering</div>
+                        <div class="info-sub">Web publishing, version control, and core computing concepts</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="two-col">
+                <div class="info-card">
+                    <div class="info-label">Academic Focus</div>
+                    <div class="info-value">Mathematics &amp; Computing</div>
+                    <div class="info-sub">
+                        Combining formal mathematical structure with practical engineering workflows,
+                        clean documentation, and systematic problem-solving.
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-label">Current Toolkit</div>
+                    <div class="info-value">Core Foundations</div>
+                    <div class="tag-list">
+                        <span class="tag">C Programming</span>
+                        <span class="tag">HTML &amp; CSS</span>
+                        <span class="tag">Git &amp; GitHub</span>
+                        <span class="tag">Mathematical Logic</span>
+                    </div>
+                </div>
+            </section>
         </div>
 
         <div class="menu">
             <div class="menu-content">
                 <div class="menu-item">
-                    <img src="images/location-white.png" alt="Location Icon" class="menu-icon">
-                    <p>Location</p>
+                    <img src="images/location-white.png" alt="Location Icon" class="menu-icon" />
+                    <p>Madrid, Spain</p>
                 </div>
                 <div class="menu-item">
-                    <img src="images/telephone-white.png" alt="Phone Icon" class="menu-icon">
-                    <p>+02 1234567890</p>
+                    <img src="images/telephone-white.png" alt="Phone Icon" class="menu-icon" />
+                    <p>+34 000 000 000</p>
                 </div>
                 <div class="menu-item">
-                    <img src="images/envelope-white.png" alt="Email Icon" class="menu-icon">
-                    <p>demo@gmail.com</p>
+                    <img src="images/envelope-white.png" alt="Email Icon" class="menu-icon" />
+                    <p>student@ufv.es</p>
                 </div>
             </div>
         </div>

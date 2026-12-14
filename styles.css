@@ -1,0 +1,340 @@
+:root {
+    --bg-page: #f4f5f7;
+    --surface: #ffffff;
+    --surface-soft: #f9fafb;
+    --text-main: #18202c;
+    --text-muted: #556070;
+    --accent: #1e3a8a;
+    --accent-soft: #e8eefc;
+    --dark-bar: #1f2430;
+    --menu-bar: #161b26;
+    --border: #e2e6ec;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 12px;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Header & Navigation */
+header.container {
+    background-color: var(--dark-bar);
+    color: #ffffff;
+    padding: 18px 24px;
+    border-radius: 12px 12px 0 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.header-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 7px 14px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+nav a.active {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+/* Main Content */
+main.container {
+    background-color: var(--surface);
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+}
+
+.content {
+    padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.hero-card {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 28px;
+    align-items: center;
+    background-color: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid var(--border);
+}
+
+.eyebrow {
+    display: inline-block;
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.hero-text h1 {
+    margin: 4px 0 10px;
+    font-size: 1.85rem;
+    line-height: 1.25;
+}
+
+.hero-text p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+/* Academic Grid */
+.section-title {
+    margin: 0 0 14px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.info-card {
+    background-color: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+}
+
+.info-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--accent);
+    margin-bottom: 4px;
+}
+
+.info-value {
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.info-sub {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.tag {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    font-size: 0.85rem;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+/* Contact Page */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 24px;
+}
+
+.form-box, .side-box {
+    background-color: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.btn-submit {
+    background-color: var(--accent);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    opacity: 0.92;
+}
+
+.form-note {
+    margin-top: 12px;
+    font-size: 0.88rem;
+    color: var(--accent);
+    min-height: 20px;
+}
+
+/* Bottom Icons Menu (Task Requirement) */
+.menu {
+    background-color: var(--menu-bar);
+    color: #ffffff;
+    padding: 22px 16px;
+    text-align: center;
+}
+
+.menu-content {
+    display: flex;
+    justify-content: center;
+    gap: 56px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-item p {
+    margin: 8px 0 0;
+    font-size: 0.88rem;
+    color: #e5e7eb;
+}
+
+.menu-icon {
+    width: 36px;
+    height: 36px;
+}
+
+/* Footer (Original Credit Kept) */
+.footer-section {
+    max-width: 1000px;
+    width: 100%;
+    background-color: var(--dark-bar);
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 16px;
+    border-radius: 0 0 12px 12px;
+    font-size: 0.9rem;
+}
+
+.footer-section p {
+    margin: 0;
+}
+
+.footer-section a {
+    color: #f87171;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+    .hero-card,
+    .info-grid,
+    .two-col,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-photo {
+        width: 100%;
+        max-width: 240px;
+        height: 240px;
+        justify-self: center;
+    }
+}
