@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="keywords" content="Contact, Academic Profile, UFV" />
+    <meta name="description" content="Contact page for the academic profile." />
+    <meta name="author" content="Your Name" />
+
+    <title>Contact | Fundamentals of Computer Engineering</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="container">
+        <div class="header-content">
+            <div class="header-title">Academic Profile</div>
+            <nav>
+                <a href="index.html">Profile</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="content">
+            <div>
+                <span class="eyebrow">Get in Touch</span>
+                <h1 style="margin: 6px 0 8px;">Contact</h1>
+                <p style="margin: 0; color: var(--text-muted);">
+                    Academic inquiries related to first-year coursework at Universidad Francisco de Vitoria.
+                </p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="form-box">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input id="fullName" type="text" placeholder="Your full name" />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input id="email" type="email" placeholder="name@example.com" />
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input id="subject" type="text" placeholder="Academic inquiry" />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                        <div id="formFeedback" class="form-note"></div>
+                    </form>
+                </div>
+
+                <aside class="side-box">
+                    <h2 class="section-title">Academic Details</h2>
+                    <p class="info-sub" style="margin-top: 0;">
+                        <strong>Institution:</strong> Universidad Francisco de Vitoria (UFV)
+                    </p>
+                    <p class="info-sub">
+                        <strong>Program:</strong> Double Degree in Mathematics and Computer Engineering (1st Year)
+                    </p>
+                    <p class="info-sub">
+                        <strong>Course:</strong> Fundamentals of Computer Engineering
+                    </p>
+                    <p class="info-sub">
+                        <strong>GitHub:</strong> github.com/your-username
+                    </p>
+                </aside>
+            </div>
+        </div>
+
+        <div class="menu">
+            <div class="menu-content">
+                <div class="menu-item">
+                    <img src="images/location-white.png" alt="Location Icon" class="menu-icon" />
+                    <p>Madrid, Spain</p>
+                </div>
+                <div class="menu-item">
+                    <img src="images/telephone-white.png" alt="Phone Icon" class="menu-icon" />
+                    <p>+34 000 000 000</p>
+                </div>
+                <div class="menu-item">
+                    <img src="images/envelope-white.png" alt="Email Icon" class="menu-icon" />
+                    <p>student@ufv.es</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-section">
+        <p>&copy; 2024 All Rights Reserved. Design by <a href="#">Moisés Martínez</a></p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("formFeedback").textContent =
+                "Preview mode: no message was sent externally.";
+        });
+    </script>
+</body>
+</html>
